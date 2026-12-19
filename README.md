@@ -24,8 +24,7 @@
 chmod +x setup_rsue_calendar.sh schedule_to_ics.py
 ./setup_rsue_calendar.sh
 ```
-Скрипт спросит:
+### Скрипт спросит:
 
     Группу — по умолчанию ПИ-811. Enter — оставить.
     Порт локального HTTP-сервера — по умолчанию 8765. Enter — оставить.
->>>>>>> 0b74807 (first commit)
