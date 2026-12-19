@@ -23,7 +23,7 @@
 ```bash
 chmod +x setup_rsue_calendar.sh schedule_to_ics.py
 ./setup_rsue_calendar.sh
-
+```
 Скрипт спросит:
 
     Группу — по умолчанию ПИ-811. Enter — оставить.
